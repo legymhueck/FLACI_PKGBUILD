@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=FLACI
+GenericName=Automata Simulator
+Comment=Formal languages, abstract automata, compiler and interpreter
+Exec=flaci
+Icon=flaci
+Terminal=false
+Type=Application
+Categories=Education;Science;
+Keywords=automata;formal languages;compiler;finite state machine;
+StartupWMClass=flaci
